@@ -30,7 +30,7 @@ const genussCamping: CampsiteConfig = {
     {
       title: "Ruhe zwischen Wald und Wiese",
       text: "Eingebettet zwischen Waldrand und Gleichenberg-Halle — ruhig, grün und mit viel Privatsphäre auf der eigenen Rasenfläche.",
-      image: { src: `${IMG}/gallery-6468febc44.webp`, alt: "Stellplätze des Genuss-Camping vor dem bewaldeten Hang in Bad Gleichenberg" },
+      image: { src: `${IMG}/gallery-1fa3da4eaa.webp`, alt: "Gepflasterte Stellplätze des Genuss-Camping Bad Gleichenberg im Sommer mit Rasenflächen und bewaldeten Hügeln" },
     },
     {
       title: "Therme & Genuss vor der Tür",
@@ -106,7 +106,7 @@ const genussCamping: CampsiteConfig = {
       {
         title: "Tennishalle & Fitness vor Ort",
         text: "Gleich nebenan in der Gleichenberg-Halle warten Tennishalle und Fitnessstudio — für Camper gibt es die Tageskarte um € 5.",
-        image: { src: `${IMG}/gallery-68b5937147.webp`, alt: "Stellplatz vor der Gleichenberg-Halle mit Tennis und Fitness" },
+        image: { src: `${IMG}/gallery-5bf784c2f8.webp`, alt: "Außenterrasse der Gleichenberg-Halle beim Genuss-Camping — Tennishalle und Fitnessstudio direkt nebenan" },
       },
     ],
   },
