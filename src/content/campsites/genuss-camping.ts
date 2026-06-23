@@ -86,7 +86,7 @@ const genussCamping: CampsiteConfig = {
       {
         title: "Saubere Sanitäranlagen",
         text: "Helle, gepflegte Sanitärräume mit Warmwasserduschen und Waschbecken — alles, was du für einen entspannten Campingtag brauchst, ist nah und sauber.",
-        image: { src: `${IMG}/gallery-efcbb3cfb0.webp`, alt: "Sauberer Sanitärraum mit Dusche am Genuss-Camping" },
+        image: { src: `${IMG}/gallery-54068b6efb.webp`, alt: "Dusche und Waschbecken im Sanitärgebäude des Genuss-Camping Bad Gleichenberg" },
       },
       {
         title: "Waschmaschine am Platz",
